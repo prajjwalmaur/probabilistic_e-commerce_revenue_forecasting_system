@@ -1,0 +1,28 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+*.pyo
+
+# Parquet intermediate files
+features.parquet
+features_train.parquet
+
+# Output predictions (generated at runtime)
+# output/  # Keep the folder but not large generated files
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
